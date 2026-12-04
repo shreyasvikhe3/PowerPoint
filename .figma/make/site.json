@@ -1,0 +1,10 @@
+{
+  "description": "Creates a polished, animated project presentation covering Queue Less features, registration, token flow, machine learning, technology stack, and deployment for Shreyas Vikhe.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
